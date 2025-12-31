@@ -25,7 +25,6 @@ Excel / Power BI Dataset
 - Google Apps Script
 - Gmail API
 - Microsoft Excel Power Query
-- Power BI (optional)
 - ETL (Extract, Transform, Load)
 
 ---
@@ -113,4 +112,5 @@ Manual refresh required in Excel Desktop
 ### ⭐ Author
 
 Saurabh Chatur
+
 Data Analyst  | ETL Automation 
